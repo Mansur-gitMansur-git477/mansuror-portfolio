@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Academic portfolio of Mansuror Rahman, Pharmacy student at Manarat International University.">
+<title>Mansuror Rahman | Pharmacy Student Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+:root{--navy:#101c35;--blue:#3157d5;--cyan:#62d6d0;--ink:#202a3d;--muted:#69758a;--paper:#f5f7fb;--white:#fff;--line:#e6eaf2;--shadow:0 18px 55px rgba(18,34,68,.10)}
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans',sans-serif;line-height:1.7}
+a{color:inherit;text-decoration:none}
+.nav{position:fixed;z-index:50;top:0;left:0;right:0;background:rgba(13,25,48,.88);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.09)}
+.nav-inner{max-width:1160px;margin:auto;padding:13px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-weight:700;color:#fff;letter-spacing:.4px}.brand span{color:var(--cyan)}
+.nav-links{display:flex;gap:21px;align-items:center;color:#dbe5fa;font-size:13px}
+.nav-links a{transition:.25s}.nav-links a:hover{color:var(--cyan)}
+.menu-btn{display:none;background:none;border:0;color:#fff;font-size:22px}
+.hero{min-height:680px;padding:140px 24px 90px;background:radial-gradient(circle at 80% 20%,rgba(76,116,235,.28),transparent 28%),radial-gradient(circle at 10% 90%,rgba(98,214,208,.16),transparent 28%),linear-gradient(135deg,#101c35,#172d55 62%,#203e70);color:#fff;overflow:hidden;position:relative}
+.hero:after{content:"";position:absolute;width:440px;height:440px;border:1px solid rgba(255,255,255,.09);border-radius:50%;right:-120px;bottom:-240px;box-shadow:0 0 0 55px rgba(255,255,255,.025),0 0 0 110px rgba(255,255,255,.02)}
+.hero-inner{max-width:1120px;margin:auto;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:65px;position:relative;z-index:1}
+.eyebrow{color:var(--cyan);font-size:12px;letter-spacing:2.6px;text-transform:uppercase;font-weight:700}
+h1{font:700 clamp(42px,6vw,72px)/1.08 'Playfair Display',serif;margin:18px 0}
+.hero p{max-width:610px;color:#d6e0f2;font-size:17px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:13px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:13px 19px;border-radius:12px;font-weight:700;font-size:13px;transition:.25s;border:1px solid transparent}
+.btn-primary{background:var(--cyan);color:#10203b}.btn-primary:hover{transform:translateY(-3px);box-shadow:0 10px 25px #62d6d044}
+.btn-ghost{border-color:#ffffff50;color:#fff}.btn-ghost:hover{background:#ffffff16;transform:translateY(-3px)}
+.photo-wrap{justify-self:center;position:relative;width:min(340px,78vw);aspect-ratio:4/5}
+.photo-wrap:before{content:"";position:absolute;inset:16px -16px -16px 16px;border:2px solid var(--cyan);border-radius:28px;transform:rotate(5deg)}
+.profile{position:relative;width:100%;height:100%;object-fit:cover;object-position:center 28%;border-radius:26px;box-shadow:0 25px 65px #0006}
+.photo-tag{position:absolute;bottom:20px;left:-25px;background:#fff;color:var(--navy);padding:12px 17px;border-radius:13px;box-shadow:var(--shadow);font-size:12px;font-weight:700}
+.section{padding:90px 24px;scroll-margin-top:70px}.section-inner{max-width:1080px;margin:auto}
+.section-head{text-align:center;margin-bottom:44px}.kicker{font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:var(--blue);font-weight:700}
+h2{font:700 clamp(30px,4vw,42px)/1.2 'Playfair Display',serif;color:var(--navy);margin:9px 0}
+.sub{color:var(--muted);max-width:650px;margin:0 auto}
+.about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:25px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px;box-shadow:var(--shadow)}
+.panel h3{margin:0 0 12px;color:var(--navy);font-size:18px}.panel p{color:var(--muted);margin:0}
+.fact-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+.fact{background:#f3f6fc;padding:14px;border-radius:13px}.fact small{display:block;color:var(--muted);font-size:10px;text-transform:uppercase;letter-spacing:1px}.fact strong{font-size:13px;color:var(--navy)}
+.timeline{display:grid;gap:16px;max-width:800px;margin:auto}
+.timeline-item{display:grid;grid-template-columns:55px 1fr;gap:17px;align-items:start}
+.t-icon{width:48px;height:48px;border-radius:15px;background:#e8edff;color:var(--blue);display:grid;place-items:center;font-size:18px}
+.t-content{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 22px;box-shadow:0 8px 30px #182b4d08}
+.t-content h3{margin:0;color:var(--navy);font-size:16px}.t-content p{margin:5px 0 0;color:var(--muted);font-size:13px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:23px;transition:.3s;box-shadow:0 8px 30px #182b4d08}
+.card:hover{transform:translateY(-7px);box-shadow:var(--shadow);border-color:#cbd6ff}
+.card-icon{width:45px;height:45px;border-radius:14px;background:#edf1ff;color:var(--blue);display:grid;place-items:center;font-size:18px;margin-bottom:15px}
+.card h3{margin:0 0 7px;color:var(--navy);font-size:16px}.card p{margin:0;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px}.tag{background:#edf2ff;color:#334fa8;border-radius:50px;padding:7px 12px;font-size:11px;font-weight:700}
+.interest-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.interest{background:linear-gradient(135deg,#172b50,#254a83);color:white;padding:22px;border-radius:16px;min-height:125px;display:flex;flex-direction:column;justify-content:space-between;transition:.3s}
+.interest:hover{transform:translateY(-5px)}.interest i{color:var(--cyan);font-size:20px}.interest span{font-weight:600;font-size:14px}
+.achievement-note{border-left:3px solid var(--cyan);background:#f0f8f8;padding:15px 18px;border-radius:0 12px 12px 0;color:#526274;font-size:13px;margin-top:18px}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.gallery img{width:100%;height:320px;object-fit:cover;border-radius:18px;box-shadow:var(--shadow)}
+.goal{background:linear-gradient(130deg,#142541,#254b83);color:#fff;border-radius:24px;padding:38px;position:relative;overflow:hidden}
+.goal:after{content:"✦";position:absolute;font-size:180px;color:#ffffff0b;right:25px;top:-30px}
+.goal h3{font:700 26px 'Playfair Display',serif;margin:0 0 12px}.goal p{color:#d8e4f7;max-width:760px;margin:0}
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.contact{background:#fff;border:1px solid var(--line);padding:20px;border-radius:16px;display:flex;align-items:center;gap:13px;transition:.25s}
+.contact:hover{transform:translateY(-4px);border-color:#b8c8ff}.contact i{width:42px;height:42px;border-radius:13px;background:#edf1ff;color:var(--blue);display:grid;place-items:center}
+.contact small{display:block;color:var(--muted);font-size:10px}.contact strong{font-size:12px;overflow-wrap:anywhere;color:var(--navy)}
+footer{text-align:center;background:#101c35;color:#aab9d2;padding:25px 15px;font-size:12px}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}.reveal.show{opacity:1;transform:none}
+.top{position:fixed;right:20px;bottom:20px;width:45px;height:45px;border:0;border-radius:14px;background:var(--blue);color:white;box-shadow:var(--shadow);cursor:pointer;opacity:0;pointer-events:none;transition:.25s;z-index:40}.top.visible{opacity:1;pointer-events:auto}
+@media(max-width:800px){.hero-inner{grid-template-columns:1fr;text-align:center;gap:45px}.hero p{margin:auto}.hero-actions{justify-content:center}.photo-wrap{width:260px}.about-grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.contact-grid{grid-template-columns:1fr 1fr}.nav-links{display:none;position:absolute;top:58px;left:0;right:0;background:#101c35;padding:20px 25px;flex-direction:column;align-items:flex-start}.nav-links.open{display:flex}.menu-btn{display:block}}
+@media(max-width:520px){.section{padding:68px 18px}.cards,.interest-grid,.contact-grid,.gallery{grid-template-columns:1fr}.gallery img{height:270px}.panel{padding:22px}.hero{padding-top:120px}.photo-tag{left:-8px}.fact-grid{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<nav class="nav"><div class="nav-inner">
+<a class="brand" href="#home">MR<span>.</span> PORTFOLIO</a>
+<button class="menu-btn" id="menuBtn" aria-label="Open navigation"><i class="fa-solid fa-bars"></i></button>
+<div class="nav-links" id="navLinks">
+<a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#interests">Interests</a><a href="#activities">Activities</a><a href="#goals">Goals</a><a href="#contact">Contact</a>
+</div></div></nav>
+
+<header class="hero" id="home"><div class="hero-inner">
+<div class="reveal">
+<div class="eyebrow">Academic Portfolio · Pharmacy</div>
+<h1>Mansuror<br>Rahman<span style="color:var(--cyan)">.</span></h1>
+<p>Pharmacy student at Manarat International University, curious about pharmaceutical science, laboratory learning, and the role of medicines in improving human health.</p>
+<div class="hero-actions">
+<a class="btn btn-primary" href="#about"><i class="fa-regular fa-user"></i> Explore My Portfolio</a>
+<a class="btn btn-ghost" href="#contact"><i class="fa-regular fa-paper-plane"></i> Contact Me</a>
+</div></div>
+<div class="photo-wrap reveal"><img class="profile" src="assets/profile.png" alt="Portrait of Mansuror Rahman"><div class="photo-tag"><i class="fa-solid fa-graduation-cap"></i> B.Pharm Student</div></div>
+</div></header>
+
+<section class="section" id="about"><div class="section-inner">
+<div class="section-head reveal"><div class="kicker">A little introduction</div><h2>About Me</h2><p class="sub">A brief introduction to my academic journey and interests.</p></div>
+<div class="about-grid">
+<div class="panel reveal"><h3>Hello, I'm Mansuror.</h3><p>I am an enthusiastic Pharmacy student at Manarat International University. I enjoy learning about medicines, pharmaceutical sciences, and laboratory practices. I aim to strengthen my knowledge through academic study, practical learning, teamwork, and continuous self-development.</p><div class="tags"><span class="tag">Curious Learner</span><span class="tag">Teamwork</span><span class="tag">Growth Mindset</span></div></div>
+<div class="panel reveal"><h3><i class="fa-regular fa-address-card"></i> Quick Facts</h3><div class="fact-grid">
+<div class="fact"><small>Department</small><strong>Pharmacy</strong></div><div class="fact"><small>University</small><strong>Manarat International</strong></div>
+<div class="fact"><small>Study Level</small><strong>2nd Year</strong></div><div class="fact"><small>Semester</small><strong>3rd Semester</strong></div>
+<div class="fact"><small>Current CGPA</small><strong>3.11</strong></div><div class="fact"><small>Location</small><strong>Gazipur, Bangladesh</strong></div>
+</div></div></div></div></section>
+
+<section class="section" id="education" style="background:#edf1f8"><div class="section-inner">
+<div class="section-head reveal"><div class="kicker">Learning journey</div><h2>Education</h2><p class="sub">My academic background and educational milestones.</p></div>
+<div class="timeline">
+<div class="timeline-item reveal"><div class="t-icon"><i class="fa-solid fa-flask"></i></div><div class="t-content"><h3>Bachelor of Pharmacy (B.Pharm)</h3><p>Department of Pharmacy · Manarat International University</p><p>2nd Year · 3rd Semester · Current CGPA: 3.11</p></div></div>
+<div class="timeline-item reveal"><div class="t-icon"><i class="fa-solid fa-book-open"></i></div><div class="t-content"><h3>Alim (HSC Equivalent)</h3><p>Tamirul Millat Kamil Madrasha, Tongi · 2023</p><p>GPA: 5.00</p></div></div>
+<div class="timeline-item reveal"><div class="t-icon"><i class="fa-solid fa-school"></i></div><div class="t-content"><h3>Dakhil (SSC Equivalent)</h3><p>Tamirul Millat Kamil Madrasha, Tongi · 2021</p><p>GPA: 5.00</p></div></div>
+</div></div></section>
+
+<section class="section" id="skills"><div class="section-inner">
+<div class="section-head reveal"><div class="kicker">What I can do</div><h2>Skills & Competencies</h2><p class="sub">Skills I am developing through study and practical activities.</p></div>
+<div class="cards">
+<div class="card reveal"><div class="card-icon"><i class="fa-solid fa-laptop"></i></div><h3>Digital Skills</h3><p>Preparing academic documents, presentations, and working with spreadsheets.</p><div class="tags"><span class="tag">MS Word</span><span class="tag">PowerPoint</span><span class="tag">Excel</span></div></div>
+<div class="card reveal"><div class="card-icon"><i class="fa-solid fa-vial"></i></div><h3>Laboratory Learning</h3><p>Basic laboratory exposure and practical learning as part of Pharmacy education.</p><div class="tags"><span class="tag">Titration</span><span class="tag">Plant Extraction</span><span class="tag">Lab Safety</span></div></div>
+<div class="card reveal"><div class="card-icon"><i class="fa-solid fa-people-group"></i></div><h3>Personal Skills</h3><p>Working responsibly with others and communicating ideas in learning environments.</p><div class="tags"><span class="tag">Communication</span><span class="tag">Teamwork</span><span class="tag">Presentation</span></div></div>
+</div></div></section>
+
+<section class="section" id="interests" style="background:#edf1f8"><div class="section-inner">
+<div class="section-head reveal"><div class="kicker">What inspires me</div><h2>Academic & Research Interests</h2><p class="sub">Areas of pharmaceutical science I am interested in exploring further.</p></div>
+<div class="interest-grid">
+<div class="interest reveal"><i class="fa-solid fa-capsules"></i><span>Pharmacology</span></div>
+<div class="interest reveal"><i class="fa-solid fa-atom"></i><span>Pharmaceutical Chemistry</span></div>
+<div class="interest reveal"><i class="fa-solid fa-microscope"></i><span>Drug Discovery & Development</span></div>
+<div class="interest reveal"><i class="fa-solid fa-prescription-bottle-medical"></i><span>Pharmaceutical Technology</span></div>
+<div class="interest reveal"><i class="fa-solid fa-shield-heart"></i><span>Quality Assurance</span></div>
+<div class="interest reveal"><i class="fa-solid fa-dna"></i><span>Pharmaceutical Research</span></div>
+</div></div></section>
+
+<section class="section" id="activities"><div class="section-inner">
+<div class="section-head reveal"><div class="kicker">Beyond the classroom</div><h2>Activities & Highlights</h2><p class="sub">Experiences and learning activities that contribute to my personal development.</p></div>
+<div class="cards">
+<div class="card reveal"><div class="card-icon"><i class="fa-solid fa-handshake-angle"></i></div><h3>Volunteer Experience</h3><p>Interested in contributing to community and educational activities through volunteering.</p></div>
+<div class="card reveal"><div class="card-icon"><i class="fa-solid fa-compass"></i></div><h3>Scout Training</h3><p>Scout-related training has supported my interest in discipline, teamwork, and responsibility.</p></div>
+<div class="card reveal"><div class="card-icon"><i class="fa-solid fa-book-open-reader"></i></div><h3>Academic Engagement</h3><p>Assignments, class presentations, and laboratory practicals are part of my ongoing learning journey.</p></div>
+</div>
+<div class="achievement-note"><strong>Portfolio note:</strong> This section highlights activities and learning experiences. Verified awards, certificates, and project titles can be added when available.</div>
+<div class="gallery" style="margin-top:25px"><img src="assets/campus-photo.jpg" alt="Mansuror Rahman"><img src="assets/profile.png" alt="Mansuror Rahman outdoors"></div>
+</div></section>
+
+<section class="section" id="goals" style="background:#edf1f8"><div class="section-inner">
+<div class="section-head reveal"><div class="kicker">Looking ahead</div><h2>Future Goals</h2></div>
+<div class="goal reveal"><h3>Learning today, contributing tomorrow.</h3><p>My goal is to complete my Bachelor of Pharmacy degree with strong academic and practical knowledge. I hope to build a meaningful career in the pharmaceutical sector, explore research opportunities, and contribute to medicine quality, development, and better healthcare.</p></div>
+</div></section>
+
+<section class="section" id="contact"><div class="section-inner">
+<div class="section-head reveal"><div class="kicker">Let's connect</div><h2>Contact</h2><p class="sub">Thank you for visiting my academic portfolio.</p></div>
+<div class="contact-grid">
+<a class="contact reveal" href="mailto:mansurrahman478@gmail.com"><i class="fa-regular fa-envelope"></i><span><small>Email</small><strong>mansurrahman478@gmail.com</strong></span></a>
+<a class="contact reveal" href="https://www.google.com/maps/search/?api=1&query=Tongi%2C+Gazipur%2C+Bangladesh" target="_blank" rel="noopener"><i class="fa-solid fa-location-dot"></i><span><small>Location</small><strong>Tongi, Gazipur, Bangladesh</strong></span></a>
+<a class="contact reveal" href="#education"><i class="fa-solid fa-graduation-cap"></i><span><small>Academic Department</small><strong>Department of Pharmacy</strong></span></a>
+</div></div></section>
+<footer>© <span id="year"></span> Mansuror Rahman · Academic Portfolio<br>Manarat International University</footer>
+<button class="top" id="topBtn" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+<script>
+const menuBtn=document.getElementById('menuBtn'),navLinks=document.getElementById('navLinks');
+menuBtn.addEventListener('click',()=>navLinks.classList.toggle('open'));
+navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>navLinks.classList.remove('open')));
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');observer.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+const topBtn=document.getElementById('topBtn');
+window.addEventListener('scroll',()=>topBtn.classList.toggle('visible',window.scrollY>500));
+topBtn.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body></html>
